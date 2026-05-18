@@ -1,5 +1,5 @@
 # Md Azgor Hossain
-### MBA Candidate · Finance & Strategy · Equity Research
+### MBA Candidate · Finance & Strategy · Equity Research · FP&A
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/md-azgor-hossain-umd)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:md.sohal.47@gmail.com)
