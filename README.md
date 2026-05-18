@@ -31,7 +31,7 @@ My work sits at the intersection of rigorous financial modeling, data-driven for
 
 
 
-📁 **[View all pitch reports →](./mayer-fund-equity-research)**
+📁 **[View all pitch reports →](https://github.com/md-azgor-hossain/mayer-fund-equity-research)**
 
 ---
 
@@ -123,7 +123,7 @@ I am actively seeking **full-time roles** starting **June 2026** in:
 - Investment Banking / Equity Research
 - Strategy & Consulting
 
-📬 Reach me at [md.sohal.47@gmail.com] or connect on [LinkedIn](https://linkedin.com/in/md-azgor-hossain-umd)).
+📬 Reach me at md.sohal.47@gmail.com or connect on [LinkedIn](https://linkedin.com/in/md-azgor-hossain-umd).
 
 ---
 
